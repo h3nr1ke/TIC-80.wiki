@@ -4,7 +4,7 @@
 # TIC-80 tiny computer
 ### https://tic.computer
 
-**TIC-80** is a tiny computer which you can use to make, play, and share tiny games. Built-in development tools include code, sprite, map and sound editors which along with the command line tools, provide everything you need to create a mini retro game. Once your game is finished you can export it to a cartridge file, which can be stored and uploaded to the [TIC-80 website](https://tic.computer/). Alternatively, it can be packed into a stand-alone player that works on all popular platforms and can be distributed as you wish. To make a retro styled game, the whole process of creation takes place under some technical limitations: 240x136 pixels [display](coordinate), a 16 color [palette](palette), 256 8x8 color sprites, 4 channel sound, etc.
+**TIC-80** é um pequeno computador que você pode utilizar para criar, jogar e compartilhar pequenos jogos. Built-in development tools include code, sprite, map and sound editors which along with the command line tools, provide everything you need to create a mini retro game. Once your game is finished you can export it to a cartridge file, which can be stored and uploaded to the [TIC-80 website](https://tic.computer/). Alternatively, it can be packed into a stand-alone player that works on all popular platforms and can be distributed as you wish. To make a retro styled game, the whole process of creation takes place under some technical limitations: 240x136 pixels [display](coordinate), a 16 color [palette](palette), 256 8x8 color sprites, 4 channel sound, etc.
 
 ## Manual
 
