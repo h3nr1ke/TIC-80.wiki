@@ -4,7 +4,7 @@
 # TIC-80 tiny computer
 ### https://tic.computer
 
-**TIC-80** é um pequeno computador que você pode utilizar para criar, jogar e compartilhar pequenos jogos. Built-in development tools include code, sprite, map and sound editors which along with the command line tools, provide everything you need to create a mini retro game. Once your game is finished you can export it to a cartridge file, which can be stored and uploaded to the [TIC-80 website](https://tic.computer/). Alternatively, it can be packed into a stand-alone player that works on all popular platforms and can be distributed as you wish. To make a retro styled game, the whole process of creation takes place under some technical limitations: 240x136 pixels [display](coordinate), a 16 color [palette](palette), 256 8x8 color sprites, 4 channel sound, etc.
+**TIC-80** é um pequeno computador que você pode utilizar para criar, jogar e compartilhar pequenos jogos. Você recebe ferramentas integradas para o desenvolvimento: editor de código, sprites, mapas, editores de som e um terminal de linha de comando, o que é suficiente para criar um mini jogo retrô. Uma vez que seu jogo esteja finalizad, você por exporta-loem um arquivo que será o cartucho, que pode ser armazenado e enviado para [o site do TIC-80](https://tic.computer/). Uma outra opção é empacotar em um player stand-alone que funcionará nas plataformas mais populares e pode ser distribuído como você bem entender. Para desenvolver um jogo no estilo retrô, todo o processo de criação e execução existem sob um série de limitações técnicas: [display](coordinate) de 240x136 pixel, [paleta](palette)de 16 cores, 256 sprites coloridos de 8x8 pixel, 4 canais de som, etc.
 
 ## Manual
 
@@ -21,7 +21,7 @@
 1. [Mods](#mods)
 1. [Credits](#credits)
 
-## Specification
+## Especificações
 
     Display          240x136 pixels, 16-color palette
     Input            4 gamepads with 8 buttons / mouse / keyboard
@@ -33,7 +33,7 @@
 
 ```
 .-----------------------------------.
-|           80K RAM LAYOUT          |
+|    LAYOUT DA MEMÓRIA RAM de 80K   |
 |-----------------------------------|
 | ADDR  | INFO              | SIZE  |
 |-------+-------------------+-------|
@@ -62,13 +62,13 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 '-----------------------------------'
 ```
 
-[Full memory layout specification](RAM)
+[Especificação completa do layout da memória](RAM)
 
 ## Console
 
 ![Console Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/console.gif)
 
-### Available Commands
+### Comandos disponíveis
 * `help` - Show available commands
 * `ram` - Show 80K [RAM](RAM) layout
 * `exit` - Exit the application
@@ -94,11 +94,11 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 * `keymap` - Configure keyboard buttons mapping ([got removed in later versions](https://twitter.com/tic_computer/status/1004349470396571648))
 * `surf` - Open carts browser
 
-## Code Editor
+## Editor de Código
 
 ![Code Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/code.gif)
 
-### Cartridge Metadata
+### Metadata do Cartucho
 
 ``` lua
 dofile("example.lua")                     -- Can be used to load a Lua file from the TIC-80 executable's directory.                    
@@ -130,7 +130,7 @@ You can download a quick function reference sheet suitable for viewing or printi
 * [SCN](SCN) - Called on every line render, has one parameter
 * [OVR](OVR) - Called on every frame. You can draw things like a HUD on a separate layer (with own palette)
 
-### Functions
+### Funcções
 * [print](print) - Print string with system font
 * [font](font) - Print string with font defined in foreground sprites
 * [clip](clip) - Set screen clipping region
@@ -167,7 +167,7 @@ You can download a quick function reference sheet suitable for viewing or printi
 * [textri](textri) - Draw triangle filled with texture
 * [exit](exit) - Interrupt program and return to console
 
-### Using external code editors
+### Utilizando editor de código externos
 
 There are two methods by which you can run code from an external Lua file:
 1. add `dofile('game.lua')` as the first line of the built-in editor and place `game.lua` in the correct location:
@@ -186,7 +186,7 @@ There are two methods by which you can run code from an external Lua file:
 
 [Sublime Text 3 package](https://github.com/AlRado/Sublime-TIC-80) - Syntax highlighting and auto-complete TIC-80 functions in Sublime Text. By [@AlRado](https://github.com/AlRado)
 
-## Sprite Editor
+## Editor de Sprites
 
 ![Sprite Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/sprite.gif)
 
@@ -208,11 +208,11 @@ A number at top left shows the selected sprite index. On the far left is a brush
 
 Below the tool set is a color selector with 16 colors. Starting the system or a new cart initializes the palette to the default **DB16**. On the right is an RGB editor button for the palette colors.
 
-## Map Editor
+## Editor de Mapa
 
 ![Map Editor Demo](https://github.com/Redstoners/random/blob/master/tic-80/map_editor_demo.gif?raw=true)
 
-## SFX Editor
+## Editor de SFX (Efeitos Sonoros)
 
 ![SFX Editor Screen Capture](http://i.imgur.com/DBkl0C0.gif)
 
@@ -231,7 +231,7 @@ The **Loop** function lets you repeat parts of your SFX. The first number contro
 
 Call `sfx(id)` to run your sound effect
 
-## Music Editor
+## Editor de Música
 
 ![Music Editor Screen Capture](http://i.imgur.com/Wr4vuRo.gif)
 
@@ -247,7 +247,7 @@ You can press `SPACE` to preview the note you're currently on and `ENTER` to pla
 
 ![Music Editor Hotkeys](https://i.imgur.com/nG6D9vK.png)
 
-## Hotkeys
+## Atalhos
 
     ESC                     switch console/editor
     ALT+~                   show console
@@ -273,7 +273,7 @@ You can press `SPACE` to preview the note you're currently on and `ENTER` to pla
     F9                      start/stop GIF video recording
     SHIFT+ENTER             play pattern from cursor position in the music editor
 
-## Command Line Arguments
+## Parâmetros de linha de comando
 
 Native versions of TIC support some arguments when called from the command line or other programs (such as an external editor). Absolute and relative file paths are supported.
 
@@ -290,7 +290,7 @@ Native versions of TIC support some arguments when called from the command line 
     tic80 -fullscreen                        start in fullscreen mode
     tic80 -skip                              skip startup animation (0.60.0)
 
-## Supported Platforms
+## Plataformas Suportadas
 
 TIC is developed with pure C language and with SDL and LUA libraries. It works on all popular platforms, including:
 
@@ -316,13 +316,13 @@ There is a fork of TIC-80 that supports game scripting with the Brainfuck langua
 There is a fork of TIC-80 that supports exercises within Lua (with multiple unit tests, progress save, and other features) to help with teaching programming and game development. This university project was renamed 'FEUP-8' and can be found here [afonsojramos/feup-8](https://github.com/afonsojramos/feup-8/).
 
 
-## Translators
+## Tradutores
 
 * French translation (WIP)         : [GitHub @Red-Rapious](https://github.com/Red-Rapious/TIC-80/blob/master/README.md)
 * Chinese translation              : [GitHub @Ark2000](https://github.com/Ark2000/TIC-80/blob/master/README.md)
 * Brazilian Portuguese translation : [GitHub @h3nr1ke](https://github.com/h3nr1ke/TIC-80/blob/master/README.md)
 
-## Credits
+## Créditos
 
 * Filippo Rivato - [Twitter @HomineLudens](https://twitter.com/HomineLudens)  
 * Fred Bednarski - [Twitter @FredBednarski](https://twitter.com/FredBednarski)  
