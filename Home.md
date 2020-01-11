@@ -8,28 +8,28 @@
 
 ## Manual
 
-1. [Specification](#specification)
+1. [Especificação](#specification)
 1. [Console](#console)
-1. [Code Editor](#code-editor)
-1. [Sprite Editor](#sprite-editor)
-1. [Map Editor](#map-editor)
-1. [SFX Editor](#sfx-editor)
-1. [Music Editor](#music-editor)
-1. [Hotkeys](#hotkeys)
-1. [Command Line Arguments](#command-line-arguments)
-1. [Supported Platforms](#supported-platforms)
+1. [Editor de Código](#code-editor)
+1. [Editor de Sprite](#sprite-editor)
+1. [Editor de Mapa](#map-editor)
+1. [Editor de Efeitos Sonoros](#sfx-editor)
+1. [Editor de Música](#music-editor)
+1. [Atalhos](#hotkeys)
+1. [Argumentos de Linha de Comando](#command-line-arguments)
+1. [Plataformas Suportadas](#supported-platforms)
 1. [Mods](#mods)
-1. [Credits](#credits)
+1. [Créditos](#credits)
 
 ## Especificações
 
-    Display          240x136 pixels, 16-color palette
-    Input            4 gamepads with 8 buttons / mouse / keyboard
-    Sprites          256 8x8 foreground sprites and 256 8x8 background tiles
-    Map              240x136 cells, 1920x1088 pixels (240*8 x 136*8)
-    Sound            4 channels (with editable waveform envelopes)
-    Code             64KB (or 512KB in PRO bankswitching)
-    Bankswitching    Up to 8 banks in cart (PRO version only)
+    Tela             240x136 pixels, paleta de 16 cores
+    Entrada          4 controles com 8 botões / mouse / teclado
+    Sprites          256 sprites 8x8 frontais e 256 8x8 sprites para background
+    Mapa             240x136 células, 1920x1088 pixels (240*8 x 136*8)
+    Som              4 canais (com formatos de ondas editáveis)
+    Código           64KB (ou 512KB utilizando os bancos [bankswitching] na versão PRO)
+    Bankswitching    Até 8 bancos no cartucho (somente na versão PRO)
 
 ```
 .-----------------------------------.
