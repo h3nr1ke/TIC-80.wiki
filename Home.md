@@ -37,27 +37,27 @@
 |-----------------------------------|
 | ADDR  | INFO              | SIZE  |
 |-------+-------------------+-------|
-| 00000 | SCREEN            | 16320 | 240x136 = 32640 4bit pixels
-| 03FC0 | PALETTE           | 48    | 16 x 24bit RGB color values
-V 03FF0 | PALETTE MAP       | 8     | 16 x 4bit color indexes (for palette swapping of individual sprites)
-R 03FF8 | BORDER COLOR      | 1     | 4bit color value
-A 03FF9 | SCREEN OFFSET     | 2     | horz/vert screen offset [-128...+127]
-M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile set (system cursor if 0)
+| 00000 | TELA              | 16320 | 240x136 = 32640 4bit pixels
+| 03FC0 | PALETA            | 48    | 16 x 24bit valors de cor RGB
+V 03FF0 | MAPA DA PALETA    | 8     | 16 x 4bit índices de cores (para troca de paleta para sprites individuais)
+R 03FF8 | COR DE BORDA      | 1     | Valores de cor de 4bit
+A 03FF9 | OFFSET DE TELA    | 2     | offset de tela horizontal/vertical [-128...+127]
+M 03FFB | CURSOR DO MOUSE   | 1     | índice do cursor do mouse na lista de imagens frontais (cursor do sistema se 0)
 | 03FFC | ...               | 4     |
 |-------+-------------------+-------|
-| 04000 | BG SPRITES        | 8192  | 256 8x8 4bit bg sprites - #0 to #255
-| 06000 | FG SPRITES (TILES)| 8192  | 256 8x8 4bit fg sprites (tiles) - #256 to #511
-| 08000 | MAP               | 32640 | 8x8 240x136 map cells
-| 0FF80 | GAMEPADS          | 4     | state for 4 gamepads
-| 0FF84 | MOUSE             | 4     | mouse state X / Y / buttons
-| 0FF88 | KEYBOARD          | 4     | keyboard state, codes for 4 pressed buttons
+| 04000 | SPRITES DE BG       | 8192  | 256 8x8 4bit sprites de background - #0 até #255
+| 06000 | SPRITES DE FG(TILES)| 8192  | 256 8x8 4bit sprites frontais (tiles) - #256 até #511
+| 08000 | MAPS              | 32640 | 8x8 240x136 células do mapa
+| 0FF80 | CONTROLES         | 4     | State para 4 controles
+| 0FF84 | MOUSE             | 4     | State do mouse X / Y / botões
+| 0FF88 | TECLADO           | 4     | Status do teclado, código para 4 botões pressionados
 | 0FF8C | ...               | 16    |
-| 0FF9C | SOUND REGISTERS   | 72    | 18 bytes x 4 channels
-| 0FFE4 | WAVEFORMS         | 256   | 16 waveforms, each 32 x 4bit values
-| 100E4 | SFX               | 4224  | 64 sounds
-| 11164 | MUSIC PATTERNS    | 11520 | 64 rows x 60 patterns
-| 13E64 | MUSIC TRACKS      | 408   | 8 tracks
-| 13FFC | MUSIC POS         | 4     | state of music engine
+| 0FF9C | REGISTROS DE SOM  | 72    | 18 bytes x 4 canais
+| 0FFE4 | FORMAS DE ONDA    | 256   | 16 formas de onda, valores de 32 x 4bit cada
+| 100E4 | SFX (EFEITOS SONOROS)| 4224  | 64 sons
+| 11164 | PADRÕES DE MÚSICA | 11520 | 64 linhas x 60 padrões
+| 13E64 | TRILHAS MUSICAIS  | 408   | 8 trilhas
+| 13FFC | MUSIC POS         | 4     | Condição atual da engine de música
 | 14000 | ...               | 0     |
 '-----------------------------------'
 ```
@@ -69,13 +69,13 @@ M 03FFB | MOUSE CURSOR      | 1     | index of mouse cursor in foreground tile s
 ![Console Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/console.gif)
 
 ### Comandos disponíveis
-* `help` - Show available commands
-* `ram` - Show 80K [RAM](RAM) layout
-* `exit` - Exit the application
-* `edit` - Show editors
-* `new [lua | moon | js | wren | fennel]` - Create new _Hello World_ cartridge
-* `load <cart> [sprites | map | cover | code | sfx | music | palette]` - Load cartridge <cart> from the local filesystem (you can type cart name without .tic extension), also you can load only data section (sprites, map...) from other cart
-* `save <cart>` - Save cartridge <cart> to the local filesystem, use `.lua / .js / .moon` cart extension to save it in text format **[PRO version]**
+* `help` - Exibe os comandos disponíveis
+* `ram` - Exibe o layout dos 80K de [RAM](RAM)
+* `exit` - Sair da aplicação
+* `edit` - Exibe os editores
+* `new [lua | moon | js | wren | fennel]` - Cria um novo cartucho _Hello World_
+* `load <cartucho> [sprites | map | cover | code | sfx | music | palette]` - Carrega o cartucho <cartucho> a partir do sistema de arquivos local (você pode digitar o nome sem a extensão .tic), também é possível carregar apenas a seção de dados (sprites, mapa...) de outro cartucho
+* `save <cartucho>` - Save cartridge <cart> to the local filesystem, use `.lua / .js / .moon` cart extension to save it in text format **[PRO version]**
 * `run` - Run current project
 * `resume` - Resume last loaded project
 * `dir` - Show list of local files
