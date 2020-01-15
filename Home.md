@@ -75,24 +75,24 @@ M 03FFB | CURSOR DO MOUSE     | 1     | índice do cursor do mouse na lista de i
 * `edit` - Exibe os editores
 * `new [lua | moon | js | wren | fennel]` - Cria um novo cartucho _Hello World_
 * `load <cartucho> [sprites | map | cover | code | sfx | music | palette]` - Carrega o cartucho <cartucho> a partir do sistema de arquivos local (você pode digitar o nome sem a extensão .tic), também é possível carregar apenas a seção de dados (sprites, mapa...) de outro cartucho
-* `save <cartucho>` - Save cartridge <cart> to the local filesystem, use `.lua / .js / .moon` cart extension to save it in text format **[PRO version]**
+* `save <cartucho>` - Salva o cartucho <cartucho> nos arquivos locais, utilize as extensões `.lua / .js / .moon` para salvar no versão texto **[versão PRO]**
 * `run` - Executa o projeto atual
 * `resume` - Continua a execução do último projeto carregado
 * `dir` - Exibe uma lista dos arquivos locais
 * `cd` - Troca o diretório
 * `mkdir` - Cria o diretório
-* `folder` - Open working directory in OS (Windows, Linux, MacOSX)
-* `add` - Show file open dialog to add file to TIC
-* `del <file>` - Delete <file> from the filesystem
-* `get <file>` - Show file save dialog to download file
-* `export [html | native | sprites | cover | map]` - Export HTML, NATIVE build of game or sprites and cover as .gif
-* `import [sprites | cover | map]` - Import sprites or cover from .gif
-* `cls` - Clear screen
-* `demo` - Install demo carts
-* `version` - Show the current version (0.60.3)
-* `config [save | default]` - Show **config.tic** file editor, use **save** param to save current configuration, use **default** to edit default cart template
-* `keymap` - Configure keyboard buttons mapping ([got removed in later versions](https://twitter.com/tic_computer/status/1004349470396571648))
-* `surf` - Open carts browser
+* `folder` - Abre o diretório de trabalho no Sistema Operacional (Windows, Linux, MacOSX)
+* `add` - Exibe a janela para abrir um arquivo e adicionar ao TIC
+* `del <arquivo>` - Apaga o <arquivo> do sistema de arquivos
+* `get <arquivo>` - Exibe a janela para salvar o arquivo
+* `export [html | native | sprites | cover | map]` - Exportar HTML, compilação NATIVA do jogo ou sprites e outras imagens como .gif
+* `import [sprites | cover | map]` - Importa sprites ou outras imagens a partir de um .gif
+* `cls` - Limpa a tela
+* `demo` - Instala cartuchos de demonstração
+* `version` - Exibe a versão atual (0.60.3)
+* `config [save | default]` - Exibe o editor de arquivo **config.tic**, utilize o parâmetro **save** para salvar a configuração atual, utilize **default** para editar o template padrão de cartuchos
+* `keymap` - COnfigure o mapeamento do botãoes do teclado ([removido em versão mais novas](https://twitter.com/tic_computer/status/1004349470396571648))
+* `surf` - Abri a busca de cartuchos
 
 ## Editor de Código
 
