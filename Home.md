@@ -292,35 +292,35 @@ Native versions of TIC support some arguments when called from the command line 
 
 ## Plataformas Suportadas
 
-TIC is developed with pure C language and with SDL and LUA libraries. It works on all popular platforms, including:
+TIC é desenvolvido em linguagem C pura, SDL e bibliotecas LUA. Funciona nas plataformas mais populares, incluindo:
 
-    HTML5               
-    Windows             
-    Windows 10 UWP      
-    Linux 32/64bit      
+    HTML5
+    Windows
+    Windows 10 UWP
+    Linux 32/64bit
     Android             
     Mac OS X            
     Raspberry Pi        
     Pocket CHIP         
-    iOS (courtesy of CliffsDover and Bruno Philipe)
+    iOS (cortesia de CliffsDover e Bruno Philipe)
     libretro            
 
-You can find the iOS/tvOS version here 
+Você pode encontrar as verões para iOS/tvOS aqui
 - 0.60.3: https://github.com/brunophilipe/TIC-80
 - 0.45.0: https://github.com/CliffsDover/TIC-80
 
 ## Mods
 
-There is a fork of TIC-80 that supports game scripting with the Brainfuck language. See https://github.com/lolbot-iichan/TIC-80/wiki for details and samples.
+Existe um fork do TIC-80 que suporta a linguagem Brainfuck. Veja https://github.com/lolbot-iichan/TIC-80/wiki para detalhes e exemplos.
 
-There is a fork of TIC-80 that supports exercises within Lua (with multiple unit tests, progress save, and other features) to help with teaching programming and game development. This university project was renamed 'FEUP-8' and can be found here [afonsojramos/feup-8](https://github.com/afonsojramos/feup-8/).
+Existe um fork do TIC-80 que suporta exercícios feitos em Lua (com vários testes unitários, salvamento progressivo, e outras funcionalidades) para auxiliar no ensino de programção e desenvolvimento de jogos. Este projeto universitário foi renomeado para 'FEUP-8' e pode ser encontrado aqui [afonsojramos/feup-8](https://github.com/afonsojramos/feup-8/).
 
 
 ## Tradutores
 
-* French translation (WIP)         : [GitHub @Red-Rapious](https://github.com/Red-Rapious/TIC-80/blob/master/README.md)
-* Chinese translation              : [GitHub @Ark2000](https://github.com/Ark2000/TIC-80/blob/master/README.md)
-* Brazilian Portuguese translation : [GitHub @h3nr1ke](https://github.com/h3nr1ke/TIC-80/blob/master/README.md)
+* Francês (WIP)         : [GitHub @Red-Rapious](https://github.com/Red-Rapious/TIC-80/blob/master/README.md)
+* Chinês                : [GitHub @Ark2000](https://github.com/Ark2000/TIC-80/blob/master/README.md)
+* Português Brasileiro  : [GitHub @h3nr1ke](https://github.com/h3nr1ke/TIC-80/blob/master/README.md)
 
 ## Créditos
 
