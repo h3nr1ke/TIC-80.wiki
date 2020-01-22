@@ -1,4 +1,4 @@
-## TIC coordinate system
+## Sistema de coordenadas do TIC
 
 TIC-80 has a native screen resolution of 240 pixels wide and 136 pixels tall (30:17 aspect ratio). Proportions are kept when resizing, so any reference in the code is considered to be at the "virtual" native resolution, no matter if you are working with a 4K monitor at full-screen.
 
