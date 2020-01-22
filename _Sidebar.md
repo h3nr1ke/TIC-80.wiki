@@ -3,11 +3,11 @@
 ***
 
 * [Console](Home#console)
-* [Code Editor](Home#code-editor)
-* [Sprite Editor](Home#Sprite-editor)
-* [Map Editor](Home#map-editor)
-* [SFX Editor](Home#sfx-editor)
-* [Music Editor](Home#music-editor)
+* [Editor de Código](Home#code-editor)
+* [Editor de Sprite](Home#Sprite-editor)
+* [Editor de Mapa](Home#map-editor)
+* [Editor de Efeitos Sonoros](Home#sfx-editor)
+* [Editor de Música](Home#music-editor)
 
 ***
 
