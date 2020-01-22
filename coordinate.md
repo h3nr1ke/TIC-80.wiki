@@ -1,20 +1,21 @@
 ## Sistema de coordenadas do TIC
 
-TIC-80 has a native screen resolution of 240 pixels wide and 136 pixels tall (30:17 aspect ratio). Proportions are kept when resizing, so any reference in the code is considered to be at the "virtual" native resolution, no matter if you are working with a 4K monitor at full-screen.
+TIC-80 possui um resolução nativa de 240 pixels de largura por 136 pixels de altura (aspect ratio de 30:17). Proporções são mantidas quando redimensionadas, portante, qualquer referência no código é considerada como uma resolução nativa "virtual", não importando se você está trabalhando com monitores 4K em full-screen.
 
-The coordinates, as with most devices, start from the top-left corner of the screen.
+As coordenadas, como na maioria dos dispositivos, iniciar no canto superior esquerdo da tela.
 
-X refers to the horizontal coordinate starting from 0 (left side) to 239 (right side).
-Y refers to the vertical coordinate starting from 0 (top) to 135 (bottom).
+X indica a coordenada horizontal iniciando em 0 (lado esquerdo) até 239 (lado direito).
+Y indica a coordenada vertical iniciando em 0 (topo) até 135 (base).
 
-Here's a picture:
+Aqui uma imagem para ilustrar:
 
 
 ![TIC coordinate](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/coordinate.png)
 
-and the code for it:
+e o código para ela:
+
 ``` lua
---Coordinate system demo
+--Demonstração do sistema de coordenadas
 
 function TIC()
 
